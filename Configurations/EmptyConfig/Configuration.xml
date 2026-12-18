@@ -71,6 +71,7 @@
 		<ChildObjects>
 			<CommonModule>CHATMCP_ФункцииСервера</CommonModule>
 			<CommonModule>CHATMCP_LLM</CommonModule>
+                <CommonModule>CHATMCP_MarkdownToHTML</CommonModule>
 		<HTTPService>CHATMCP_MCP</HTTPService>
 		<InformationRegister>ИсторияПерепискиЧатаLLM</InformationRegister>
 	</ChildObjects>
